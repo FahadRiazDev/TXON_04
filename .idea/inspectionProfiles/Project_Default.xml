@@ -1,0 +1,49 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="asn1crypto" />
+          <option value="Babel" />
+          <option value="cbor2" />
+          <option value="chardet" />
+          <option value="cryptography" />
+          <option value="decorator" />
+          <option value="docutils" />
+          <option value="freezegun" />
+          <option value="gevent" />
+          <option value="greenlet" />
+          <option value="idna" />
+          <option value="Jinja2" />
+          <option value="libsass" />
+          <option value="lxml" />
+          <option value="MarkupSafe" />
+          <option value="num2words" />
+          <option value="openpyxl" />
+          <option value="Pillow" />
+          <option value="psutil" />
+          <option value="psycopg2" />
+          <option value="pyopenssl" />
+          <option value="PyPDF2" />
+          <option value="PyPDF" />
+          <option value="pypiwin32" />
+          <option value="python-dateutil" />
+          <option value="python-ldap" />
+          <option value="python-stdnum" />
+          <option value="qrcode" />
+          <option value="reportlab" />
+          <option value="requests" />
+          <option value="rjsmin" />
+          <option value="rl-renderPM" />
+          <option value="urllib3" />
+          <option value="vobject" />
+          <option value="Werkzeug" />
+          <option value="xlrd" />
+          <option value="XlsxWriter" />
+          <option value="zeep" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
